@@ -1,4 +1,4 @@
-简体中文 | [English](./README.md)
+简体中文 | [English](./readme.md)
 
 # AI-Quant-Factor-Miner: Agentic 量化研究框架
 
